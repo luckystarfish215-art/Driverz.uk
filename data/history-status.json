@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
   "status": "success",
-  "last_checked_date": "2026-11-30",
-  "today_snapshot": "history/daily/2026-11-30.json",
+  "last_checked_date": "2026-12-02",
+  "today_snapshot": "history/daily/2026-12-02.json",
   "station_count": 8163,
-  "daily_snapshot_count": 194,
-  "newest_snapshot": "2026-11-30",
+  "daily_snapshot_count": 195,
+  "newest_snapshot": "2026-12-02",
   "newest_snapshot_age_days": 0,
   "days_available": 30,
-  "history_summary_station_count": 500,
+  "history_summary_station_count": 8123,
   "history_summary_latest_station_count": 8163,
   "history_summary_valid_days": 30,
   "monthly_summaries": {
-    "files_found": 7,
-    "valid_files": 7,
+    "files_found": 8,
+    "valid_files": 8,
     "invalid_files": 0,
-    "incomplete_files": 1
+    "incomplete_files": 2
   },
   "retention": {
     "mode": "dry-run",
@@ -25,6 +25,7 @@
   "errors": [],
   "warnings": [
     "First collection month is partial: 2026-05.json (11/31 days)",
+    "Current month summary is partial: 2026-12.json (1/31 days)",
     "Retention has 11 blocked snapshot(s)."
   ]
 }
