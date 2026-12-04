@@ -1,51 +1,51 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "generated_at": "2026-12-03T12:57:52.376364+00:00",
-  "snapshot_files_found": 2,
-  "snapshot_files_processed": 2,
+  "generated_at": "2026-12-04T19:29:21.599088+00:00",
+  "snapshot_files_found": 3,
+  "snapshot_files_processed": 3,
   "first_snapshot": "2026-12-02",
-  "last_snapshot": "2026-12-03",
+  "last_snapshot": "2026-12-04",
   "fuel_types": {
     "e10": {
-      "days_available": 2,
-      "average": 154.646,
-      "minimum_daily_average": 154.331,
+      "days_available": 3,
+      "average": 154.231,
+      "minimum_daily_average": 153.401,
       "maximum_daily_average": 154.962,
       "start_average": 154.962,
-      "end_average": 154.331,
-      "change": -0.631,
-      "valid_station_prices": 15876
+      "end_average": 153.401,
+      "change": -1.561,
+      "valid_station_prices": 23818
     },
     "e5": {
-      "days_available": 2,
-      "average": 173.85,
-      "minimum_daily_average": 173.235,
+      "days_available": 3,
+      "average": 173.377,
+      "minimum_daily_average": 172.432,
       "maximum_daily_average": 174.465,
       "start_average": 174.465,
-      "end_average": 173.235,
-      "change": -1.23,
-      "valid_station_prices": 12561
+      "end_average": 172.432,
+      "change": -2.033,
+      "valid_station_prices": 18846
     },
     "b7": {
-      "days_available": 2,
-      "average": 187.756,
-      "minimum_daily_average": 187.531,
+      "days_available": 3,
+      "average": 187.426,
+      "minimum_daily_average": 186.766,
       "maximum_daily_average": 187.981,
       "start_average": 187.981,
-      "end_average": 187.531,
-      "change": -0.451,
-      "valid_station_prices": 16112
+      "end_average": 186.766,
+      "change": -1.215,
+      "valid_station_prices": 24172
     },
     "sdv": {
-      "days_available": 2,
-      "average": 207.496,
-      "minimum_daily_average": 207.331,
+      "days_available": 3,
+      "average": 207.258,
+      "minimum_daily_average": 206.782,
       "maximum_daily_average": 207.661,
       "start_average": 207.661,
-      "end_average": 207.331,
-      "change": -0.33,
-      "valid_station_prices": 8377
+      "end_average": 206.782,
+      "change": -0.88,
+      "valid_station_prices": 12568
     }
   },
   "skipped_files": []
