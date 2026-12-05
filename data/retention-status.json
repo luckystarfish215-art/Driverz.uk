@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T19:29:21.686207+00:00",
+  "generated_at": "2026-12-05T18:59:50.180537+00:00",
   "mode": "dry-run",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "retention_days": 90,
-  "cutoff_date": "2026-09-05",
-  "daily_snapshots_found": 197,
+  "cutoff_date": "2026-09-06",
+  "daily_snapshots_found": 198,
   "retained_count": 90,
-  "eligible_count": 96,
+  "eligible_count": 97,
   "blocked_count": 11,
   "deleted_count": 0,
   "invalid_files": [],
@@ -490,6 +490,11 @@
     {
       "file": "2026-09-04.json",
       "date": "2026-09-04",
+      "monthly_summary": "2026-09.json"
+    },
+    {
+      "file": "2026-09-05.json",
+      "date": "2026-09-05",
       "monthly_summary": "2026-09.json"
     }
   ],
