@@ -1,11 +1,11 @@
 {
   "status": "success",
   "message": "latest.json generated successfully from data/fuel_data.csv.",
-  "checked_at": "2026-12-06T16:05:14.902090+00:00",
+  "checked_at": "2026-12-07T16:05:14.572360+00:00",
   "csv_file": "data/fuel_data.csv",
-  "row_count": 8166,
-  "station_count": 8166,
-  "usable_station_count": 8155,
+  "row_count": 8167,
+  "station_count": 8167,
+  "usable_station_count": 8156,
   "columns": [
     "forecourt_update_timestamp",
     "forecourts.node_id",
