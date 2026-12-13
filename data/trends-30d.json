@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-12T03:48:14.257263+00:00",
-  "latest_snapshot_date": "2026-12-12",
+  "generated_at": "2026-12-13T02:25:33.474337+00:00",
+  "latest_snapshot_date": "2026-12-13",
   "days_available": 30,
   "valid_snapshot_days": 30,
   "skipped_snapshot_days": 0,
   "uk_average": {
     "e5": {
-      "today": 169.35,
-      "previous": 186.99,
-      "change": -17.64,
-      "today_snapshot_date": "2026-12-12",
-      "previous_snapshot_date": "2026-11-10",
+      "today": 169.11,
+      "previous": 186.46,
+      "change": -17.35,
+      "today_snapshot_date": "2026-12-13",
+      "previous_snapshot_date": "2026-11-11",
       "valid_days_for_fuel": 30,
-      "priced_station_count": 6284
+      "priced_station_count": 6287
     },
     "e10": {
-      "today": 150.53,
-      "previous": 168.49,
-      "change": -17.96,
-      "today_snapshot_date": "2026-12-12",
-      "previous_snapshot_date": "2026-11-10",
+      "today": 150.25,
+      "previous": 167.85,
+      "change": -17.6,
+      "today_snapshot_date": "2026-12-13",
+      "previous_snapshot_date": "2026-11-11",
       "valid_days_for_fuel": 30,
-      "priced_station_count": 7947
+      "priced_station_count": 7950
     },
     "b7": {
-      "today": 184.02,
-      "previous": 197.35,
+      "today": 183.71,
+      "previous": 197.04,
       "change": -13.33,
-      "today_snapshot_date": "2026-12-12",
-      "previous_snapshot_date": "2026-11-10",
+      "today_snapshot_date": "2026-12-13",
+      "previous_snapshot_date": "2026-11-11",
       "valid_days_for_fuel": 30,
-      "priced_station_count": 8066
+      "priced_station_count": 8069
     },
     "sdv": {
-      "today": 204.09,
-      "previous": 216.84,
-      "change": -12.75,
-      "today_snapshot_date": "2026-12-12",
-      "previous_snapshot_date": "2026-11-10",
+      "today": 203.83,
+      "previous": 216.56,
+      "change": -12.73,
+      "today_snapshot_date": "2026-12-13",
+      "previous_snapshot_date": "2026-11-11",
       "valid_days_for_fuel": 30,
-      "priced_station_count": 4192
+      "priced_station_count": 4195
     }
   }
 }
