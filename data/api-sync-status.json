@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "started_at": "2026-12-14T16:03:08.431991+00:00",
-  "finished_at": "2026-12-14T16:04:44.566835+00:00",
+  "started_at": "2026-12-15T16:03:12.348284+00:00",
+  "finished_at": "2026-12-15T16:04:41.520179+00:00",
   "price_records": 8164,
-  "info_records": 8171,
-  "csv_rows": 8171,
+  "info_records": 8172,
+  "csv_rows": 8172,
   "csv_file": "data/fuel_data.csv",
   "latest_json": "data/latest.json"
 }
