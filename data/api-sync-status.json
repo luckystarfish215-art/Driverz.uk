@@ -1,8 +1,8 @@
 {
   "status": "success",
-  "started_at": "2026-12-18T16:03:08.129798+00:00",
-  "finished_at": "2026-12-18T16:04:07.356386+00:00",
-  "price_records": 8167,
+  "started_at": "2026-12-19T16:03:10.373334+00:00",
+  "finished_at": "2026-12-19T16:03:49.084179+00:00",
+  "price_records": 8168,
   "info_records": 8175,
   "csv_rows": 8175,
   "csv_file": "data/fuel_data.csv",
