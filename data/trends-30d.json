@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-21T19:58:49.409586+00:00",
-  "latest_snapshot_date": "2026-12-21",
+  "generated_at": "2026-12-22T17:44:55.734148+00:00",
+  "latest_snapshot_date": "2026-12-22",
   "days_available": 30,
   "valid_snapshot_days": 30,
   "skipped_snapshot_days": 0,
   "uk_average": {
     "e5": {
-      "today": 166.93,
-      "previous": 181.37,
-      "change": -14.44,
-      "today_snapshot_date": "2026-12-21",
-      "previous_snapshot_date": "2026-11-19",
+      "today": 166.77,
+      "previous": 180.78,
+      "change": -14.01,
+      "today_snapshot_date": "2026-12-22",
+      "previous_snapshot_date": "2026-11-20",
       "valid_days_for_fuel": 30,
-      "priced_station_count": 6286
+      "priced_station_count": 6287
     },
     "e10": {
-      "today": 147.89,
-      "previous": 162.38,
-      "change": -14.49,
-      "today_snapshot_date": "2026-12-21",
-      "previous_snapshot_date": "2026-11-19",
+      "today": 147.69,
+      "previous": 161.62,
+      "change": -13.93,
+      "today_snapshot_date": "2026-12-22",
+      "previous_snapshot_date": "2026-11-20",
       "valid_days_for_fuel": 30,
       "priced_station_count": 7956
     },
     "b7": {
-      "today": 180.34,
-      "previous": 193.46,
-      "change": -13.12,
-      "today_snapshot_date": "2026-12-21",
-      "previous_snapshot_date": "2026-11-19",
+      "today": 179.9,
+      "previous": 192.95,
+      "change": -13.05,
+      "today_snapshot_date": "2026-12-22",
+      "previous_snapshot_date": "2026-11-20",
       "valid_days_for_fuel": 30,
       "priced_station_count": 8075
     },
     "sdv": {
-      "today": 200.26,
-      "previous": 213.4,
-      "change": -13.14,
-      "today_snapshot_date": "2026-12-21",
-      "previous_snapshot_date": "2026-11-19",
+      "today": 199.9,
+      "previous": 212.97,
+      "change": -13.07,
+      "today_snapshot_date": "2026-12-22",
+      "previous_snapshot_date": "2026-11-20",
       "valid_days_for_fuel": 30,
       "priced_station_count": 4195
     }
