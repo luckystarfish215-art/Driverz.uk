@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-23T17:38:51.491228+00:00",
-  "latest_snapshot_date": "2026-12-23",
+  "generated_at": "2026-12-24T17:28:28.783682+00:00",
+  "latest_snapshot_date": "2026-12-24",
   "days_available": 30,
   "valid_snapshot_days": 30,
   "skipped_snapshot_days": 0,
   "uk_average": {
     "e5": {
-      "today": 166.82,
-      "previous": 180.42,
-      "change": -13.6,
-      "today_snapshot_date": "2026-12-23",
-      "previous_snapshot_date": "2026-11-21",
+      "today": 166.77,
+      "previous": 177.98,
+      "change": -11.21,
+      "today_snapshot_date": "2026-12-24",
+      "previous_snapshot_date": "2026-11-22",
       "valid_days_for_fuel": 30,
       "priced_station_count": 6287
     },
     "e10": {
-      "today": 147.68,
-      "previous": 161.07,
-      "change": -13.39,
-      "today_snapshot_date": "2026-12-23",
-      "previous_snapshot_date": "2026-11-21",
+      "today": 147.61,
+      "previous": 158.34,
+      "change": -10.73,
+      "today_snapshot_date": "2026-12-24",
+      "previous_snapshot_date": "2026-11-22",
       "valid_days_for_fuel": 30,
-      "priced_station_count": 7956
+      "priced_station_count": 7955
     },
     "b7": {
-      "today": 179.71,
-      "previous": 192.56,
-      "change": -12.85,
-      "today_snapshot_date": "2026-12-23",
-      "previous_snapshot_date": "2026-11-21",
+      "today": 179.44,
+      "previous": 190.44,
+      "change": -11.0,
+      "today_snapshot_date": "2026-12-24",
+      "previous_snapshot_date": "2026-11-22",
       "valid_days_for_fuel": 30,
-      "priced_station_count": 8075
+      "priced_station_count": 8074
     },
     "sdv": {
-      "today": 199.92,
-      "previous": 212.74,
-      "change": -12.82,
-      "today_snapshot_date": "2026-12-23",
-      "previous_snapshot_date": "2026-11-21",
+      "today": 199.8,
+      "previous": 211.01,
+      "change": -11.21,
+      "today_snapshot_date": "2026-12-24",
+      "previous_snapshot_date": "2026-11-22",
       "valid_days_for_fuel": 30,
       "priced_station_count": 4194
     }
