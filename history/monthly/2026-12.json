@@ -1,51 +1,51 @@
 {
   "schema_version": 1,
   "month": "2026-12",
-  "generated_at": "2026-12-24T17:28:49.019901+00:00",
-  "snapshot_files_found": 21,
-  "snapshot_files_processed": 21,
+  "generated_at": "2026-12-25T17:25:59.175602+00:00",
+  "snapshot_files_found": 22,
+  "snapshot_files_processed": 22,
   "first_snapshot": "2026-12-02",
-  "last_snapshot": "2026-12-24",
+  "last_snapshot": "2026-12-25",
   "fuel_types": {
     "e10": {
-      "days_available": 21,
-      "average": 150.346,
+      "days_available": 22,
+      "average": 150.222,
       "minimum_daily_average": 147.614,
       "maximum_daily_average": 154.962,
       "start_average": 154.962,
       "end_average": 147.614,
       "change": -7.348,
-      "valid_station_prices": 166904
+      "valid_station_prices": 174859
     },
     "e5": {
-      "days_available": 21,
-      "average": 169.403,
+      "days_available": 22,
+      "average": 169.283,
       "minimum_daily_average": 166.772,
       "maximum_daily_average": 174.465,
       "start_average": 174.465,
       "end_average": 166.773,
       "change": -7.692,
-      "valid_station_prices": 131970
+      "valid_station_prices": 138257
     },
     "b7": {
-      "days_available": 21,
-      "average": 183.369,
+      "days_available": 22,
+      "average": 183.19,
       "minimum_daily_average": 179.437,
       "maximum_daily_average": 187.981,
       "start_average": 187.981,
       "end_average": 179.437,
       "change": -8.545,
-      "valid_station_prices": 169393
+      "valid_station_prices": 177467
     },
     "sdv": {
-      "days_available": 21,
-      "average": 203.458,
+      "days_available": 22,
+      "average": 203.291,
       "minimum_daily_average": 199.796,
       "maximum_daily_average": 207.661,
       "start_average": 207.661,
       "end_average": 199.796,
       "change": -7.865,
-      "valid_station_prices": 88030
+      "valid_station_prices": 92224
     }
   },
   "skipped_files": []

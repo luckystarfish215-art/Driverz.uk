@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-24T17:28:28.783682+00:00",
-  "latest_snapshot_date": "2026-12-24",
+  "generated_at": "2026-12-25T17:25:32.715978+00:00",
+  "latest_snapshot_date": "2026-12-25",
   "days_available": 30,
   "valid_snapshot_days": 30,
   "skipped_snapshot_days": 0,
   "uk_average": {
     "e5": {
       "today": 166.77,
-      "previous": 177.98,
-      "change": -11.21,
-      "today_snapshot_date": "2026-12-24",
-      "previous_snapshot_date": "2026-11-22",
+      "previous": 179.5,
+      "change": -12.73,
+      "today_snapshot_date": "2026-12-25",
+      "previous_snapshot_date": "2026-11-23",
       "valid_days_for_fuel": 30,
       "priced_station_count": 6287
     },
     "e10": {
       "today": 147.61,
-      "previous": 158.34,
-      "change": -10.73,
-      "today_snapshot_date": "2026-12-24",
-      "previous_snapshot_date": "2026-11-22",
+      "previous": 160.17,
+      "change": -12.56,
+      "today_snapshot_date": "2026-12-25",
+      "previous_snapshot_date": "2026-11-23",
       "valid_days_for_fuel": 30,
       "priced_station_count": 7955
     },
     "b7": {
       "today": 179.44,
-      "previous": 190.44,
-      "change": -11.0,
-      "today_snapshot_date": "2026-12-24",
-      "previous_snapshot_date": "2026-11-22",
+      "previous": 191.93,
+      "change": -12.49,
+      "today_snapshot_date": "2026-12-25",
+      "previous_snapshot_date": "2026-11-23",
       "valid_days_for_fuel": 30,
       "priced_station_count": 8074
     },
     "sdv": {
       "today": 199.8,
-      "previous": 211.01,
-      "change": -11.21,
-      "today_snapshot_date": "2026-12-24",
-      "previous_snapshot_date": "2026-11-22",
+      "previous": 212.11,
+      "change": -12.31,
+      "today_snapshot_date": "2026-12-25",
+      "previous_snapshot_date": "2026-11-23",
       "valid_days_for_fuel": 30,
       "priced_station_count": 4194
     }
