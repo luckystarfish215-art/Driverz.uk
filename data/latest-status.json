@@ -1,7 +1,7 @@
 {
   "status": "success",
   "message": "latest.json generated successfully from data/fuel_data.csv.",
-  "checked_at": "2026-12-26T16:05:23.051877+00:00",
+  "checked_at": "2026-12-27T16:06:16.495739+00:00",
   "csv_file": "data/fuel_data.csv",
   "row_count": 8177,
   "station_count": 8177,
