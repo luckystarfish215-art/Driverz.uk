@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-29T18:20:11.066617+00:00",
-  "latest_snapshot_date": "2026-12-29",
+  "generated_at": "2026-12-30T18:09:13.316595+00:00",
+  "latest_snapshot_date": "2026-12-30",
   "days_available": 30,
   "valid_snapshot_days": 30,
   "skipped_snapshot_days": 0,
   "uk_average": {
     "e5": {
-      "today": 166.72,
-      "previous": 175.97,
-      "change": -9.25,
-      "today_snapshot_date": "2026-12-29",
-      "previous_snapshot_date": "2026-11-27",
+      "today": 166.58,
+      "previous": 175.74,
+      "change": -9.16,
+      "today_snapshot_date": "2026-12-30",
+      "previous_snapshot_date": "2026-11-28",
       "valid_days_for_fuel": 30,
-      "priced_station_count": 6275
+      "priced_station_count": 6287
     },
     "e10": {
-      "today": 147.55,
-      "previous": 156.93,
-      "change": -9.38,
-      "today_snapshot_date": "2026-12-29",
-      "previous_snapshot_date": "2026-11-27",
+      "today": 147.37,
+      "previous": 156.52,
+      "change": -9.15,
+      "today_snapshot_date": "2026-12-30",
+      "previous_snapshot_date": "2026-11-28",
       "valid_days_for_fuel": 30,
-      "priced_station_count": 7937
+      "priced_station_count": 7951
     },
     "b7": {
-      "today": 179.3,
-      "previous": 189.43,
-      "change": -10.13,
-      "today_snapshot_date": "2026-12-29",
-      "previous_snapshot_date": "2026-11-27",
+      "today": 178.87,
+      "previous": 189.12,
+      "change": -10.25,
+      "today_snapshot_date": "2026-12-30",
+      "previous_snapshot_date": "2026-11-28",
       "valid_days_for_fuel": 30,
-      "priced_station_count": 8056
+      "priced_station_count": 8069
     },
     "sdv": {
-      "today": 199.66,
-      "previous": 208.95,
-      "change": -9.29,
-      "today_snapshot_date": "2026-12-29",
-      "previous_snapshot_date": "2026-11-27",
+      "today": 199.31,
+      "previous": 208.65,
+      "change": -9.34,
+      "today_snapshot_date": "2026-12-30",
+      "previous_snapshot_date": "2026-11-28",
       "valid_days_for_fuel": 30,
-      "priced_station_count": 4180
+      "priced_station_count": 4195
     }
   }
 }
